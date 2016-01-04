@@ -20,8 +20,6 @@ github desktopを起動し、
 4. 「rubyfiles」を選択して、下部の「Clone Rubyfiles」でクローンを実行
 5. 保存先を聞かれるので [環境構築時に作成した作業フォルダ]\CentOS6.7\を指定
 
-1. a
-
 ![リポジトリのローカルへのクローン](images/githubdesktop_001.png)
 
 以上で、指定したローカルのフォルダにリポジトリの内容がコピーされます。
