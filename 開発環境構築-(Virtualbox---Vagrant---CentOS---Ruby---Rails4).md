@@ -88,5 +88,5 @@ vagrantのデフォルトでは、Vagrantファイルのあるフォルダ(今�
 
 のエラーが出た場合は、以下のページを参考にしてください。
 
-[agrantでmountエラーの解決方法](http://qiita.com/osamu1203/items/10e19c74c912d303ca0b)
+[Vagrantでmountエラーの解決方法](http://qiita.com/osamu1203/items/10e19c74c912d303ca0b)
 
