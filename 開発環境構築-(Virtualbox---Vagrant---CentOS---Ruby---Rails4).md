@@ -30,6 +30,10 @@ Box名もCentOS6.7に変更します。
 
 `vagrant box add CentOS6.7 https://github.com/CommanderK5/packer-centos-template/releases/download/0.6.7/vagrant-centos-6.7.box`
 
+Vagarantファイルを置くフォルダ名も6.7に変更します。
+
+> [作業フォルダパス]\CentOS6.7
+
 
 ### Rubyのインストール
 
@@ -52,9 +56,37 @@ Railsサーバーを起動してアプリケーションを動かす際にアク
 
 `Rails s -b 0.0.0.0`
 
+### 仮想環境のBoxエクスポート
+
+環境構築が終わった時点で、仮想環境をBoxにエクスポートしておくと、
+再度やり直す場合も vagrant box add で環境構築済みの仮想環境が使用できます。
+
+Vagrantファイルのあるフォルダ(今回の開発環境では [作業フォルダ]/CentOS6.7)に移動して
+
+`vagrant package`
+
+で、同フォルダにboxとしてエクスポートされます。
+box addするときはboxファイルのあるフォルダに移動して
+
+`vagrant box add ファイル名`
+
+とします。
+
 
 ## トラブルシューティング
 
 ### /vagrantの共有フォルダがマウントされない場合
 
-vagrantのデフォルトでは、Vagrantファイルのあるフォルダ(今回の開発環境では c:\
+vagrantのデフォルトでは、Vagrantファイルのあるフォルダ(今回の開発環境では [作業フォルダ]/CentOS6.7)が、仮想環境の/vagrantにマウントされ、共有フォルダとして使用できます。
+
+もしvagrant upで
+
+> Failed to mount folders in Linux guest. This is usually beacuse
+> the "vboxsf" file system is not available. Please verify that
+> the guest additions are properly installed in the guest and
+> can work properly. The command attempted was:
+
+のエラーが出た場合は、以下のページを参考にしてください。
+
+[agrantでmountエラーの解決方法](http://qiita.com/osamu1203/items/10e19c74c912d303ca0b)
+
