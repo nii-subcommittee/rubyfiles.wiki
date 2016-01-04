@@ -42,10 +42,8 @@ github desktopを起動し、
 
 でアクセスできます。
 
-    `
-cd /vagrant/rubyfiles/sample
-rails s -b 0.0.0.0
-    `
+    cd /vagrant/rubyfiles/sample
+    rails s -b 0.0.0.0
 
 で、クローンしたリポジトリのRailsアプリケーションを実行できます。
 
