@@ -13,12 +13,11 @@ Windows上でgithubを使用した開発をする場合、公式アプリケー�
 ## リポジトリのクローン
 
 github desktopを起動し、
-
-・「＋」を押す
-・「Clone」を選択 (Github上のリポジトリをローカルにクローンする)
-・「nii-subcommittee」を選択
-・「rubyfiles」を選択して、下部の「Clone Rubyfiles」でクローンを実行
-・保存先を聞かれるので [環境構築時に作成した作業フォルダ]\CentOS6.7\を指定
+1. 「＋」を押す
+2. 「Clone」を選択 (Github上のリポジトリをローカルにクローンする)
+3. 「nii-subcommittee」を選択
+4. 「rubyfiles」を選択して、下部の「Clone Rubyfiles」でクローンを実行
+5. 保存先を聞かれるので [環境構築時に作成した作業フォルダ]\CentOS6.7\を指定
 
 ![リポジトリのローカルへのクローン](images/githubdesktop_001.png)
 
