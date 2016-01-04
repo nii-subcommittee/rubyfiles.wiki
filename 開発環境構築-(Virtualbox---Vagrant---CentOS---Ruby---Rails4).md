@@ -1,5 +1,3 @@
-# 開発環境構築 (Virtualbox Vagrant CentOS Ruby Rails4)
-
 ## はじめに
 
 Rails開発環境をVirtualbox + Vagrantで構築した仮想環境のCentOS上に作ります。
