@@ -15,6 +15,8 @@ git Cloneで取得します。
 
 `
 cd 展開先ディレクトリ（どこでもOK)
+`
+`
 git clone https://github.com/tak-hasegawa/sample_app.git
 `
 
