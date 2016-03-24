@@ -12,11 +12,13 @@
 # サンプルアプリケーションの取得・デプロイ
 
 git Cloneで取得します。
+展開先（任意）のディレクトリを作成して
 
 `
-cd 展開先ディレクトリ（どこでもOK)    
 git clone https://github.com/tak-hasegawa/sample_app.git
 `
+
+で必要なファイル一式が取得できます。
 
 サーバーからgithubにつながる場合は、上記のコマンドで取得。
 もしくはPCにCloneしてからサーバーへ転送。
@@ -41,7 +43,7 @@ sample_appディレクトリで以下のコマンドでテストを実行。
 buncle exec rake test
 `
 
-![buncle exec rake test コマンド](wiki/images/rake_test.png)
+![buncle exec rake test コマンド](wiki/images/rake_test.PNG)
 
 21run, 55 assertions, 0 failer, 0 errorと出れば成功です。
 (55件のテスト項目を通過しています)
