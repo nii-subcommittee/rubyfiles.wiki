@@ -43,7 +43,7 @@ sample_appディレクトリで以下のコマンドでテストを実行。
 buncle exec rake test
 `
 
-![buncle exec rake test コマンド](wiki/images/rake_test.PNG)
+![buncle exec rake test コマンド](images/rake_test.PNG)
 
 21run, 55 assertions, 0 failer, 0 errorと出れば成功です。
 (55件のテスト項目を通過しています)
