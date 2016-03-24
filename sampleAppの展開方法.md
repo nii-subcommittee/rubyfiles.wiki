@@ -18,7 +18,7 @@ git Cloneで取得します。
 git clone https://github.com/tak-hasegawa/sample_app.git
 `
 
-で必要なファイル一式が取得できます。
+で必要なファイル一式が、実行可能な状態そのままで取得できるかと思います。
 
 サーバーからgithubにつながる場合は、上記のコマンドで取得。
 もしくはPCにCloneしてからサーバーへ転送。
