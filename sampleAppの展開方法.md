@@ -4,7 +4,7 @@
 
 # 環境の準備
 
-> https://github.com/nii-subcommittee/rubyfiles/wiki/%E9%96%8B%E7%99%BA%E7%92%B0%E5%A2%83%E6%A7%8B%E7%AF%89-(Virtualbox---Vagrant---CentOS---Ruby---Rails4)
+> [開発環境の準備](開発環境構築-(Virtualbox---Vagrant---CentOS---Ruby---Rails4))
 
 を参考に、RubyとRailsをインストール。
 
