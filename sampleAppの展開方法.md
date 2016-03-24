@@ -43,10 +43,10 @@ twitter bootstrapも組み込まれた状態です。
 sample_appディレクトリで以下のコマンドでテストを実行。
 
 `
-buncle exec rake test
+bundle exec rake test
 `
 
-![buncle exec rake test コマンド](images/rake_test.PNG)
+![bundle exec rake test コマンド](images/rake_test.PNG)
 
 21run, 55 assertions, 0 failer, 0 errorと出れば成功です。
 (55件のテスト項目を通過しています)
