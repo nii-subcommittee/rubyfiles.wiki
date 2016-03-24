@@ -48,3 +48,5 @@ buncle exec rake test
 21run, 55 assertions, 0 failer, 0 errorと出れば成功です。
 (55件のテスト項目を通過しています)
 
+
+ちなみに、テストコードは "sample_app/test" のcontrollers / models / integrationにありますので、興味があれば覗いてみて下さい。
